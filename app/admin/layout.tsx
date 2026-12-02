@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { Menu, X, LogOut, Package, Image as ImageIcon, ShoppingBag, Settings, LayoutDashboard, Gift, Handshake, Trophy } from "lucide-react";
+import { Menu, X, LogOut, Package, Image as ImageIcon, ShoppingBag, Settings, LayoutDashboard, Gift, Handshake, Trophy, Boxes, Tag, ShoppingCart, Receipt } from "lucide-react";
 import { useAuth } from "@/app/providers";
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
@@ -21,6 +21,15 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     { href: "/admin/loyalty", label: "Loyalty", icon: Trophy },
     { href: "/admin/carousel", label: "Banners", icon: ImageIcon },
     { href: "/admin/orders", label: "Orders", icon: ShoppingBag },
+    { href: "/admin/inventory", label: "Inventory", icon: Boxes },
+    {label: "POS Pricing", href: "/admin/pos-pricing",icon: Tag,
+},
+{
+  href: "/admin/pos",
+  label: "Point of Sale",
+  icon: ShoppingCart,
+},
+{ href: "/admin/pos/sales", label: "Sales History", icon: Receipt },
     { href: "/admin/settings", label: "Settings", icon: Settings },
   ];
 
